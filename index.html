@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denish Omondi Osongo | Temenos T24 Technical Consultant &amp; Fullstack Engineer</title>
+  <meta name="description" content="Temenos certified T24 technical consultant, jBC programmer, Cisco certified network and automation associate and fullstack engineer based in Ruiru, Kenya.">
+  <meta name="theme-color" content="#0a192f">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Denish Omondi Osongo | T24 &amp; FinTech Engineering">
+  <meta property="og:description" content="Core banking, payment rails, enterprise networks and fullstack engineering across East and West Africa.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="styles.css?v=4">
+  <script src="script.js?v=4" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <canvas class="net-canvas" id="netCanvas" aria-hidden="true"></canvas>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand" aria-label="Denish Osongo, back to top">
+        <span class="brand-mark">DO</span>
+        <span class="brand-text">DENISH<span class="accent">.T24</span></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+        <i class="fa-solid fa-bars" aria-hidden="true"></i>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#engagements">Engagements</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#credentials">Credentials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button type="button" class="cmd-btn" id="openPalette" aria-haspopup="dialog" aria-label="Open command palette"><i class="fa-solid fa-terminal" aria-hidden="true"></i> <kbd>Ctrl K</kbd></button>
+        <a class="btn btn-primary" href="mailto:draizosongo@gmail.com?subject=Request%20for%20resume%20and%20project%20documentation" data-request><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i> Request resume</a>
+        <a class="btn btn-whatsapp" href="https://wa.me/254790080461" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp
+        </a>
+      </div>
+    </nav>
+  </header>
+  <div class="backdrop" id="backdrop"></div>
+
+  <main id="main">
+    <section class="hero container" id="home" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <p class="status"><span class="status-dot" aria-hidden="true"></span> Open to collaboration · Ruiru, Kenya</p>
+        <h1 id="heroTitle">Denish Omondi <span class="accent">Osongo</span></h1>
+        <p class="typed" aria-hidden="true"><span class="prompt">$</span> <span id="typed">integrate --core T24 --rails TPH,RTGS</span><span class="caret"></span></p>
+        <ul class="role-list">
+          <li>Temenos Certified T24 Technical Consultant &amp; Developer</li>
+          <li>jBC Programmer</li>
+          <li>Cisco Certified Network &amp; DevNet Associate</li>
+          <li>Fullstack Software Engineer at STRAJ Solutions Inc.</li>
+        </ul>
+        <p class="lead">I connect mission-critical core banking engines, including Temenos Transact R20, Arrangement Architecture and TPH/RTGS payment rails, with modern microservices, enterprise networks and cloud-native infrastructure for institutions in East and West Africa.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#engagements">View engagements <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+          <a class="btn btn-ghost" href="mailto:draizosongo@gmail.com?subject=Request%20for%20resume%20and%20project%20documentation" data-request><i class="fa-solid fa-file-lines" aria-hidden="true"></i> Request resume &amp; docs</a>
+          <a class="btn btn-ghost" href="https://github.com/draiz33559283/draiz33559283" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a>
+        </div>
+      </div>
+
+      <aside class="code-card glass" aria-label="Live system profile">
+        <div class="code-bar">
+          <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <span class="code-title">system_profile.json</span>
+          <button type="button" class="copy-btn" id="copyJson" aria-label="Copy JSON"><i class="fa-regular fa-copy" aria-hidden="true"></i> <span>Copy</span></button>
+        </div>
+        <div class="code-tabs" role="tablist" aria-label="Profile views">
+          <button type="button" role="tab" id="tab-domains" aria-controls="json-domains" aria-selected="true">domains</button>
+          <button type="button" role="tab" id="tab-collab" aria-controls="json-collab" aria-selected="false" tabindex="-1">collaboration</button>
+          <button type="button" role="tab" id="tab-sla" aria-controls="json-sla" aria-selected="false" tabindex="-1">sla</button>
+        </div>
+<pre id="json-domains" role="tabpanel" aria-labelledby="tab-domains" tabindex="0"><code>{
+  <span class="k">"engineer"</span>: <span class="s">"Denish Omondi Osongo"</span>,
+  <span class="k">"base"</span>: <span class="s">"Ruiru, Kiambu, KE"</span>,
+  <span class="k">"core_domains"</span>: [
+    <span class="s">"Temenos Transact R20"</span>,
+    <span class="s">"Arrangement Architecture"</span>,
+    <span class="s">"TPH / RTGS Payments"</span>,
+    <span class="s">"Enterprise Networking"</span>,
+    <span class="s">"Fullstack &amp; Cloud"</span>
+  ]
+}</code></pre>
+<pre id="json-collab" role="tabpanel" aria-labelledby="tab-collab" tabindex="0" hidden><code>{
+  <span class="k">"open_to_collaborate"</span>: [
+    <span class="s">"T24 / OFS integrations"</span>,
+    <span class="s">"FinTech middleware"</span>,
+    <span class="s">"DevOps engineering"</span>,
+    <span class="s">"Network automation"</span>,
+    <span class="s">"Fullstack engineering"</span>
+  ],
+  <span class="k">"status"</span>: <span class="s">"available"</span>
+}</code></pre>
+<pre id="json-sla" role="tabpanel" aria-labelledby="tab-sla" tabindex="0" hidden><code>{
+  <span class="k">"support_tiers"</span>: [<span class="s">"L2"</span>, <span class="s">"L3"</span>],
+  <span class="k">"priority"</span>: <span class="s">"production stability"</span>,
+  <span class="k">"focus"</span>: [
+    <span class="s">"COB window optimisation"</span>,
+    <span class="s">"jBC / TAFJ diagnostics"</span>,
+    <span class="s">"high availability"</span>
+  ],
+  <span class="k">"response_terms"</span>: <span class="s">"agreed per engagement"</span>
+}</code></pre>
+      </aside>
+    </section>
+
+    <div class="stats container" aria-label="Summary">
+      <div class="stat glass"><b data-count="41">41</b><span>Temenos courses</span></div>
+      <div class="stat glass"><b data-count="46">46</b><span>Temenos credential records</span></div>
+      <div class="stat glass"><b data-count="3">3</b><span>Cisco certifications</span></div>
+      <div class="stat glass"><b data-count="2">2</b><span>Featured banking engagements</span></div>
+    </div>
+
+    <section class="section container" id="about" aria-labelledby="aboutTitle">
+      <h2 class="section-title" id="aboutTitle">Executive Profile &amp; Technical Matrix</h2>
+      <div class="about-grid">
+        <div class="prose reveal">
+          <p>I work where banking modernisation meets engineering. On the core side that means moving institutions from legacy product structures to Arrangement Architecture, and extending Transact with jBC/InfoBasic routines, versions, enquiries and OFS integrations that fit how a bank actually operates.</p>
+          <p>Extensibility matters as much as configuration. I build routines and middleware that keep the core clean: events leave T24 through queues, channels talk to it through OFS, and failures in a downstream service should not hold up a posting.</p>
+          <p>My networking and automation background covers the layer underneath, from routing and network security to REST-driven automation and IoT, while fullstack engineering lets me deliver the portals, dashboards and services around the core.</p>
+        </div>
+        <aside class="edu glass reveal">
+          <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+          <h3>Academic Background</h3>
+          <p>Zetech University</p>
+        </aside>
+      </div>
+
+      <div class="cap-grid">
+        <article class="card glass reveal">
+          <i class="card-icon fa-solid fa-building-columns" aria-hidden="true"></i>
+          <h3>Core Banking &amp; T24</h3>
+          <ul class="tags"><li>R20</li><li>AA Loans</li><li>AA Deposits</li><li>AA Accounts</li><li>LD / MM</li><li>Limits</li><li>COB</li><li>Multi-Company</li><li>Financial Accounting</li><li>Financial Reporting</li><li>IRFX</li><li>Cheques &amp; Drafts</li><li>Security (SMS)</li><li>Islamic Banking</li><li>jBC</li><li>TAFJ</li><li>OFS</li><li>Java Extensibility</li><li>Design Studio</li><li>Packager</li><li>Data Migration</li><li>Upgrades</li></ul>
+        </article>
+        <article class="card glass reveal">
+          <i class="card-icon fa-solid fa-money-bill-transfer" aria-hidden="true"></i>
+          <h3>Payments &amp; Omnichannel Middleware</h3>
+          <ul class="tags"><li>TPH</li><li>Payment Orders</li><li>Payments Hub</li><li>RTGS</li><li>ISO 8583</li><li>USSD</li><li>ActiveMQ JMS</li><li>Spring Boot</li></ul>
+        </article>
+        <article class="card glass reveal">
+          <i class="card-icon fa-solid fa-network-wired" aria-hidden="true"></i>
+          <h3>Enterprise Networking &amp; Automation</h3>
+          <ul class="tags"><li>Cisco CCNA</li><li>DevNet REST APIs</li><li>IoT</li><li>Network Security</li></ul>
+        </article>
+        <article class="card glass reveal">
+          <i class="card-icon fa-solid fa-cloud" aria-hidden="true"></i>
+          <h3>Fullstack &amp; Cloud Engineering</h3>
+          <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Python</li><li>SQL / MongoDB</li><li>Docker</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="engagements" aria-labelledby="engTitle">
+      <h2 class="section-title" id="engTitle">Core Banking Engagements</h2>
+
+      <article class="case glass reveal">
+        <header class="case-head">
+          <div><h3>CalBank Ghana</h3><p class="muted">Core banking implementation leadership</p></div>
+          <span class="pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> West Africa</span>
+        </header>
+        <dl class="case-body">
+          <div><dt>Context</dt><dd>Modernising lending and money market processing and connecting high-value payments to the core.</dd></div>
+          <div><dt>Architecture</dt><dd>Legacy LD and MM migration to Temenos Arrangement Architecture (AA), with TPH/RTGS high-value payment rail integration.</dd></div>
+          <div><dt>Impact</dt><dd>Moved lending and deposit processing towards a product-driven AA model, with high-value payments integrated into the core.</dd></div>
+        </dl>
+        <ul class="tags"><li>AA</li><li>LD → AA</li><li>MM → AA</li><li>TPH</li><li>RTGS</li></ul>
+      </article>
+
+      <article class="case glass reveal">
+        <header class="case-head">
+          <div><h3>SMEP Microfinance Bank Kenya</h3><p class="muted">L2/L3 production core banking support</p></div>
+          <span class="pill"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> East Africa</span>
+        </header>
+        <dl class="case-body">
+          <div><dt>Context</dt><dd>A live core banking estate where batch windows and daytime availability are critical.</dd></div>
+          <div><dt>Architecture</dt><dd>Close of Business (COB) optimisation, jBC/TAFJ diagnostics and high-availability stability engineering.</dd></div>
+          <div><dt>Impact</dt><dd>Supported production continuity through structured L2/L3 fault analysis and stability work.</dd></div>
+        </dl>
+        <ul class="tags"><li>COB</li><li>jBC</li><li>TAFJ</li><li>High Availability</li><li>L2 / L3</li></ul>
+      </article>
+    </section>
+
+    <section class="section container" id="architecture" aria-labelledby="archTitle">
+      <h2 class="section-title" id="archTitle">Live Engineering &amp; Open-Source Architecture</h2>
+      <div class="sim glass reveal" aria-labelledby="simTitle">
+        <div class="sim-head">
+          <div>
+            <h3 id="simTitle"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i> Transaction Flow Simulator</h3>
+            <p class="muted">Pick a scenario and follow the message through the omnichannel suite.</p>
+          </div>
+          <span class="pill">Simulation · sample data</span>
+        </div>
+        <div class="sim-controls" role="group" aria-label="Scenario">
+          <button type="button" data-scenario="sms" aria-pressed="true">SMS alert</button>
+          <button type="button" data-scenario="ussd" aria-pressed="false">USSD balance</button>
+          <button type="button" data-scenario="atm" aria-pressed="false">ATM withdrawal</button>
+          <button type="button" data-scenario="reversal" aria-pressed="false">Reversal</button>
+          <button type="button" class="run" id="runSim"><i class="fa-solid fa-play" aria-hidden="true"></i> Run</button>
+        </div>
+        <ol class="flow" id="flow"></ol>
+        <pre class="console" id="console" role="log" aria-live="polite">Ready. Press Run.</pre>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filter projects">
+        <button type="button" data-filter="all" aria-pressed="true">All</button>
+        <button type="button" data-filter="core" aria-pressed="false">Core Banking &amp; T24</button>
+        <button type="button" data-filter="payments" aria-pressed="false">Payments &amp; Channels</button>
+        <button type="button" data-filter="cloud" aria-pressed="false">Enterprise &amp; Cloud</button>
+      </div>
+      <p class="sr-only" id="filterStatus" aria-live="polite"></p>
+
+      <div class="project-grid">
+        <article class="project glass project-wide" data-category="core payments">
+          <div class="project-head">
+            <h3>T24 R20 Omnichannel Banking Suite</h3>
+            <a href="https://github.com/draiz33559283/SSI-T24-RTN-SMS-GW" target="_blank" rel="noopener noreferrer" aria-label="Omnichannel Banking Suite on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          </div>
+          <p class="muted">Real-time SMS alerts, USSD mobile banking and an ATM/POS switch around Transact.</p>
+          <ol class="pipeline">
+            <li><span class="step">Stage 1</span><h4>AUTH.ROUTINE</h4><p>InfoBasic routine <code>SSI.V.SMS.JMS.PUBLISH</code> on FUNDS.TRANSFER enriches the alert and builds a JSON payload.</p></li>
+            <li><span class="step">Stage 2</span><h4>Non-XA producer</h4><p>A CALLJ Java producer on JBoss EAP 7.2 publishes to ActiveMQ on its own thread, outside T24's XA transaction.</p></li>
+            <li><span class="step">Stage 3</span><h4>SMS &amp; USSD</h4><p>Spring Boot consumer sends SMS. A session-based USSD menu (<code>*384*7421#</code>) serves balances, airtime, transfers and loans.</p></li>
+            <li><span class="step">Stage 4</span><h4>ATM / POS switch</h4><p>TCP ISO 8583-style switch handles 0200/0210 and 0420/0430 reversals, posting to T24 over OFS.</p></li>
+          </ol>
+          <ul class="tags"><li>jBC</li><li>Java</li><li>JBoss EAP 7.2</li><li>ActiveMQ</li><li>Spring Boot</li><li>OFS</li></ul>
+        </article>
+
+        <article class="project glass" data-category="cloud">
+          <div class="project-head">
+            <h3>IT Asset &amp; Inventory Management System</h3>
+            <a href="https://github.com/draiz33559283/IT-MANAGEMENT-SYSTEM" target="_blank" rel="noopener noreferrer" aria-label="IT Management System on GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          </div>
+          <p>Enterprise IT inventory platform covering hardware and software records, warranty expiry, user administration, network scanning and AI-assisted inventory insights.</p>
+          <ul class="tags"><li>TypeScript</li><li>Next.js</li><li>Genkit</li></ul>
+        </article>
+
+        <article class="project glass" data-category="payments cloud">
+          <div class="project-head">
+            <h3>Retail POS &amp; E-Commerce Platforms</h3>
+            <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+          </div>
+          <p>Commercial storefront work in Python and JavaScript with SQL persistence, M-Pesa STK Push and card payment integration code, and Docker packaging.</p>
+          <ul class="tags"><li>Python</li><li>JavaScript</li><li>SQL</li><li>Docker</li></ul>
+          <div class="repo-links">
+            <a href="https://github.com/draiz33559283/E-SHOP" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> E-SHOP</a>
+            <a href="https://github.com/draiz33559283/RETAIL-POS" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i> RETAIL-POS</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="credentials" aria-labelledby="credTitle">
+      <h2 class="section-title" id="credTitle">Verified Credentials &amp; Certifications</h2>
+      <p class="muted cred-intro">46 Temenos credential records across 41 courses. Each link opens the record on credentials.temenos.com.</p>
+      <div class="search glass">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="certSearch" placeholder="Search certifications, e.g. Payments, TAFJ, Arrangement" aria-label="Search certifications">
+        <span id="certCount" aria-live="polite"></span>
+      </div>
+      <div class="cred-grid">
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Arrangement Architecture &amp; Lending</h3><span class="count">6</span></summary>
+          <ul>
+            <li><span>Transact Arrangement Architecture Core</span><span class="verify"><a href="https://credentials.temenos.com/e4599a97-7bbf-486e-84f6-c63d017f306f" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Core">Verify</a></span></li>
+            <li><span>Transact Arrangement Architecture Core Technical</span><span class="verify"><a href="https://credentials.temenos.com/646a99db-08b3-483c-9631-8d9930119386" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Core Technical">Verify</a></span></li>
+            <li><span>Transact Arrangement Architecture Loans</span><span class="verify"><a href="https://credentials.temenos.com/83e5122f-0655-47ae-938a-d38bab13e0cb" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Loans, record 1">Verify 1</a><a href="https://credentials.temenos.com/6e929b51-5d15-4858-aa10-83888babccf6" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Loans, record 2">Verify 2</a></span></li>
+            <li><span>Transact Arrangement Architecture Deposits</span><span class="verify"><a href="https://credentials.temenos.com/08b62fd7-0686-492a-a952-62cabd62e72a" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Deposits">Verify</a></span></li>
+            <li><span>Transact Arrangement Architecture Accounts</span><span class="verify"><a href="https://credentials.temenos.com/ef011719-0060-41e1-a506-4b8a9a41ee52" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Arrangement Architecture Accounts">Verify</a></span></li>
+            <li><span>Transact Limits</span><span class="verify"><a href="https://credentials.temenos.com/84b8a686-6377-429a-8dce-d4810ade1fbb" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Limits">Verify</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-building-columns" aria-hidden="true"></i> Core Banking &amp; Finance</h3><span class="count">10</span></summary>
+          <ul>
+            <li><span>Transact Core - Induction Business</span><span class="verify"><a href="https://credentials.temenos.com/d3d9c04f-0705-40d2-8e31-980ba9ebd2b5" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Core - Induction Business">Verify</a></span></li>
+            <li><span>Transact Business</span><span class="verify"><a href="https://credentials.temenos.com/0ff84ef0-718f-4cec-af93-12dc9771b44a" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Business">Verify</a></span></li>
+            <li><span>Transact Core Accounts</span><span class="verify"><a href="https://credentials.temenos.com/f4f20f4e-df17-464d-b683-a38b756574ff" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Core Accounts">Verify</a></span></li>
+            <li><span>Transact Core COB Management</span><span class="verify"><a href="https://credentials.temenos.com/d267d11b-5a62-48b1-bce3-6a8e797772fa" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Core COB Management">Verify</a></span></li>
+            <li><span>Multi Company</span><span class="verify"><a href="https://credentials.temenos.com/223d633c-961b-49e4-95be-8806a31fc1cf" target="_blank" rel="noopener noreferrer" aria-label="Verify Multi Company">Verify</a></span></li>
+            <li><span>Financial Accounting</span><span class="verify"><a href="https://credentials.temenos.com/a2b059db-94b2-4236-8e8e-e104e83261b4" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Accounting">Verify</a></span></li>
+            <li><span>Financial Reporting</span><span class="verify"><a href="https://credentials.temenos.com/fc673efb-893e-424a-a0ba-d823454b548f" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Reporting">Verify</a></span></li>
+            <li><span>IRFX</span><span class="verify"><a href="https://credentials.temenos.com/10f163ca-3f13-47ea-94e8-6f66748620d7" target="_blank" rel="noopener noreferrer" aria-label="Verify IRFX">Verify</a></span></li>
+            <li><span>Transact Cheque and Draft Issue Management</span><span class="verify"><a href="https://credentials.temenos.com/526aaac9-2e09-4a11-8faa-5e4e21aa482a" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Cheque and Draft Issue Management">Verify</a></span></li>
+            <li><span>Transact Security Management System</span><span class="verify"><a href="https://credentials.temenos.com/5a7c5063-ae25-4a9c-bcc8-f617340e4a42" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Security Management System">Verify</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-code" aria-hidden="true"></i> Technical &amp; Extensibility</h3><span class="count">10</span></summary>
+          <ul>
+            <li><span>Transact Core - Induction Technical</span><span class="verify"><a href="https://credentials.temenos.com/2775eb88-72bd-472e-9e8e-8f3c046a9565" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Core - Induction Technical">Verify</a></span></li>
+            <li><span>Transact Technical</span><span class="verify"><a href="https://credentials.temenos.com/fafca012-e92f-4ef7-bb3b-9780a4e45ba1" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Technical">Verify</a></span></li>
+            <li><span>Programming</span><span class="verify"><a href="https://credentials.temenos.com/47ef0675-4757-4e56-bee2-2f2a5d19898e" target="_blank" rel="noopener noreferrer" aria-label="Verify Programming">Verify</a></span></li>
+            <li><span>TAFJ</span><span class="verify"><a href="https://credentials.temenos.com/476ba089-9061-42d1-8229-275c7fb87f0b" target="_blank" rel="noopener noreferrer" aria-label="Verify TAFJ">Verify</a></span></li>
+            <li><span>Open Financial Service</span><span class="verify"><a href="https://credentials.temenos.com/f46bee7a-7264-49d8-8610-327121a42f51" target="_blank" rel="noopener noreferrer" aria-label="Verify Open Financial Service">Verify</a></span></li>
+            <li><span>Transact Extensibility Framework</span><span class="verify"><a href="https://credentials.temenos.com/ecaeeced-30d4-4e86-adf6-5109540bacf7" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Extensibility Framework">Verify</a></span></li>
+            <li><span>Extensibility for Java</span><span class="verify"><a href="https://credentials.temenos.com/4c1d6fd6-a71d-4ede-8066-dbbf4e47bdd1" target="_blank" rel="noopener noreferrer" aria-label="Verify Extensibility for Java">Verify</a></span></li>
+            <li><span>Transact Customisation</span><span class="verify"><a href="https://credentials.temenos.com/ebabe825-36d4-425c-bf62-bc51a7cc3d9a" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Customisation">Verify</a></span></li>
+            <li><span>Transact Design Studio for Core Change Management</span><span class="verify"><a href="https://credentials.temenos.com/4e4cb447-be9b-44bf-9ebd-f079e4f1e8d2" target="_blank" rel="noopener noreferrer" aria-label="Verify Transact Design Studio for Core Change Management">Verify</a></span></li>
+            <li><span>Temenos Packager</span><span class="verify"><a href="https://credentials.temenos.com/07f19ac7-7342-4010-b92e-ead0d079d8bc" target="_blank" rel="noopener noreferrer" aria-label="Verify Temenos Packager">Verify</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-money-bill-transfer" aria-hidden="true"></i> Payments</h3><span class="count">4</span></summary>
+          <ul>
+            <li><span>Payments</span><span class="verify"><a href="https://credentials.temenos.com/c9fb4a61-daad-461a-97c8-08c820741c34" target="_blank" rel="noopener noreferrer" aria-label="Verify Payments">Verify</a></span></li>
+            <li><span>Payment Temenos Payments Basics</span><span class="verify"><a href="https://credentials.temenos.com/29203654-07cd-4cbc-ae99-3c547790da6d" target="_blank" rel="noopener noreferrer" aria-label="Verify Payment Temenos Payments Basics">Verify</a></span></li>
+            <li><span>Payment Order Preliminary</span><span class="verify"><a href="https://credentials.temenos.com/6c4f6bc6-3330-4d96-99e5-e196427a2622" target="_blank" rel="noopener noreferrer" aria-label="Verify Payment Order Preliminary, record 1">Verify 1</a><a href="https://credentials.temenos.com/d82590db-d917-4c82-8d5e-a3317afd6b1f" target="_blank" rel="noopener noreferrer" aria-label="Verify Payment Order Preliminary, record 2">Verify 2</a></span></li>
+            <li><span>Payments Hub Standalone System</span><span class="verify"><a href="https://credentials.temenos.com/bde8dc68-5fbe-4da4-8242-a52e05a2cd89" target="_blank" rel="noopener noreferrer" aria-label="Verify Payments Hub Standalone System, record 1">Verify 1</a><a href="https://credentials.temenos.com/e3ff521a-962e-4dd5-beaf-22c95f2b5c60" target="_blank" rel="noopener noreferrer" aria-label="Verify Payments Hub Standalone System, record 2">Verify 2</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Delivery, Migration &amp; Upgrade</h3><span class="count">5</span></summary>
+          <ul>
+            <li><span>Temenos Implementation Methodology</span><span class="verify"><a href="https://credentials.temenos.com/8717e0a6-2d87-4b43-81f0-92170307b3e7" target="_blank" rel="noopener noreferrer" aria-label="Verify Temenos Implementation Methodology">Verify</a></span></li>
+            <li><span>Project Manager</span><span class="verify"><a href="https://credentials.temenos.com/fd0e35d1-9355-45cd-bc5c-9241d34b4e67" target="_blank" rel="noopener noreferrer" aria-label="Verify Project Manager">Verify</a></span></li>
+            <li><span>Data Migration</span><span class="verify"><a href="https://credentials.temenos.com/e8655722-f581-4a17-81f3-6d0a29f2b9ef" target="_blank" rel="noopener noreferrer" aria-label="Verify Data Migration, record 1">Verify 1</a><a href="https://credentials.temenos.com/911e0a6f-27dd-400e-b0c2-e012749cf2f0" target="_blank" rel="noopener noreferrer" aria-label="Verify Data Migration, record 2">Verify 2</a></span></li>
+            <li><span>Upgrade</span><span class="verify"><a href="https://credentials.temenos.com/fae07ced-4372-4a09-8454-b4dd870a47df" target="_blank" rel="noopener noreferrer" aria-label="Verify Upgrade">Verify</a></span></li>
+            <li><span>Managed Upgrade</span><span class="verify"><a href="https://credentials.temenos.com/fd6199fa-f902-4ba8-8c1f-62f287e5d265" target="_blank" rel="noopener noreferrer" aria-label="Verify Managed Upgrade">Verify</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-hand-holding-dollar" aria-hidden="true"></i> Islamic Banking &amp; Financial Inclusion</h3><span class="count">6</span></summary>
+          <ul>
+            <li><span>Islamic</span><span class="verify"><a href="https://credentials.temenos.com/ad50bd8b-78c6-4a1f-93bc-982e98945bca" target="_blank" rel="noopener noreferrer" aria-label="Verify Islamic">Verify</a></span></li>
+            <li><span>Islamic financing &amp; Islamic Treasury</span><span class="verify"><a href="https://credentials.temenos.com/223d7bbe-3d59-4734-b0ef-3e5565c08210" target="_blank" rel="noopener noreferrer" aria-label="Verify Islamic financing &amp; Islamic Treasury">Verify</a></span></li>
+            <li><span>Islamic deposits and profit distribution system</span><span class="verify"><a href="https://credentials.temenos.com/5027b576-8d2d-447f-b99b-35c50c6477a9" target="_blank" rel="noopener noreferrer" aria-label="Verify Islamic deposits and profit distribution system">Verify</a></span></li>
+            <li><span>Financial Inclusion Business</span><span class="verify"><a href="https://credentials.temenos.com/9cfb2d0c-fdca-406a-aa17-6fe7d53aee16" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Inclusion Business, record 1">Verify 1</a><a href="https://credentials.temenos.com/27a14a2a-533e-47bb-9aa0-29bf9511b2d5" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Inclusion Business, record 2">Verify 2</a></span></li>
+            <li><span>Financial Inclusion Technical</span><span class="verify"><a href="https://credentials.temenos.com/fe2275b9-bec8-4dbb-b6df-5e1b346d7532" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Inclusion Technical">Verify</a></span></li>
+            <li><span>Financial Inclusion Utilities</span><span class="verify"><a href="https://credentials.temenos.com/fc48c419-b093-4d3d-bdf7-64da1a972419" target="_blank" rel="noopener noreferrer" aria-label="Verify Financial Inclusion Utilities">Verify</a></span></li>
+          </ul>
+        </details>
+        <details class="glass cred" open>
+          <summary><h3><i class="fa-solid fa-network-wired" aria-hidden="true"></i> Cisco</h3><span class="count">3</span></summary>
+          <ul>
+            <li><span>CCNA (Cisco Certified Network Associate)</span><i class="fa-solid fa-circle-check ok" aria-hidden="true"></i></li>
+            <li><span>DevNet Associate, now named CCNA Automation (Network Automation &amp; APIs)</span><i class="fa-solid fa-circle-check ok" aria-hidden="true"></i></li>
+            <li><span>Cisco Certified IoT (Internet of Things)</span><i class="fa-solid fa-circle-check ok" aria-hidden="true"></i></li>
+          </ul>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <h2 class="section-title" id="contactTitle">Direct Channels &amp; Collaboration</h2>
+      <p class="muted footer-lead">For T24 implementations, payment integrations, network automation or fullstack work, reach me on any channel below.</p>
+      <p class="request-cta"><a class="btn btn-primary" href="mailto:draizosongo@gmail.com?subject=Request%20for%20resume%20and%20project%20documentation" data-request><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Request my resume &amp; project documentation</a></p>
+      <div class="contact-grid">
+        <a class="contact glass" href="https://wa.me/254790080461" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i><span><b>Phone / WhatsApp</b>+254 790 080 461</span></a>
+        <a class="contact glass" href="mailto:draizosongo@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i><span><b>Direct Email</b>draizosongo@gmail.com</span></a>
+        <a class="contact glass" href="mailto:d.osongo@straj.com"><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span><b>Corporate Email</b>d.osongo@straj.com</span></a>
+        <a class="contact glass" href="https://github.com/draiz33559283/draiz33559283" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-github" aria-hidden="true"></i><span><b>GitHub</b>draiz33559283</span></a>
+        <a class="contact glass" href="https://www.linkedin.com/in/denish-omondi-272606280" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span><b>LinkedIn</b>denish-omondi-272606280</span></a>
+        <a class="contact glass" href="https://www.google.com/maps/search/?api=1&amp;query=Ruiru%2C+Kiambu%2C+Kenya" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><b>Location</b>Ruiru, Kiambu, Kenya</span></a>
+      </div>
+      <p class="copyright">© <span id="year">2026</span> Denish Omondi Osongo</p>
+    </div>
+  </footer>
+
+  <button type="button" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
+
+  <dialog class="palette" id="palette" aria-label="Command palette">
+    <input type="text" id="paletteInput" placeholder="Type a command or section…" aria-label="Search commands" autocomplete="off">
+    <ul id="paletteList"></ul>
+    <p>↑ ↓ to move · Enter to run · Esc to close</p>
+  </dialog>
+  <div class="toast" id="toast" role="status"></div>
+
+  <dialog class="request" id="requestDialog" aria-labelledby="requestTitle">
+    <form id="requestForm">
+      <div class="request-head">
+        <h2 id="requestTitle">Request documents</h2>
+        <button type="button" id="closeRequest" aria-label="Close"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <label>Your name<input type="text" name="name" required autocomplete="name"></label>
+      <label>Company (optional)<input type="text" name="company" autocomplete="organization"></label>
+      <fieldset>
+        <legend>I would like</legend>
+        <label class="check"><input type="checkbox" name="doc" value="Resume" checked> Resume</label>
+        <label class="check"><input type="checkbox" name="doc" value="Project documentation" checked> Project documentation</label>
+      </fieldset>
+      <label>Message (optional)<textarea name="message" rows="3"></textarea></label>
+      <div class="request-actions">
+        <button type="submit" class="btn btn-primary" value="gmail">Send with Gmail</button>
+        <button type="submit" class="btn btn-ghost" value="app">Use my email app</button>
+      </div>
+      <p class="muted">This opens a ready-written email to draizosongo@gmail.com. Press Send there to deliver it.</p>
+    </form>
+  </dialog>
+</body>
+</html>
