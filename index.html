@@ -56,7 +56,7 @@
   <main id="main">
     <section class="hero container" id="home" aria-labelledby="heroTitle">
       <div class="hero-copy">
-        <p class="status"><span class="status-dot" aria-hidden="true"></span> Open to collaboration · Ruiru, Kenya</p>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span> Open to collaboration Â· Ruiru, Kenya</p>
         <h1 id="heroTitle">Denish Omondi <span class="accent">Osongo</span></h1>
         <p class="typed" aria-hidden="true"><span class="prompt">$</span> <span id="typed">integrate --core T24 --rails TPH,RTGS</span><span class="caret"></span></p>
         <ul class="role-list">
@@ -149,7 +149,9 @@
         <article class="card glass reveal">
           <i class="card-icon fa-solid fa-money-bill-transfer" aria-hidden="true"></i>
           <h3>Payments &amp; Omnichannel Middleware</h3>
-          <ul class="tags"><li>TPH</li><li>Payment Orders</li><li>Payments Hub</li><li>RTGS</li><li>ISO 8583</li><li>USSD</li><li>ActiveMQ JMS</li><li>Spring Boot</li></ul>
+          <ul class="tags"><li>TPH</li><li>Payment Orders</li><li>Payments Hub</li><li>RTGS</li><li>ISO 8583</li><li>USSD</li><li>ActiveMQ JMS</li><li>Spring Boot</li>
+            <li>Open-Banking REST</li>
+            <li>SHA-256 Idempotency</li></ul>
         </article>
         <article class="card glass reveal">
           <i class="card-icon fa-solid fa-network-wired" aria-hidden="true"></i>
@@ -177,7 +179,7 @@
           <div><dt>Architecture</dt><dd>Legacy LD and MM migration to Temenos Arrangement Architecture (AA), with TPH/RTGS high-value payment rail integration.</dd></div>
           <div><dt>Impact</dt><dd>Moved lending and deposit processing towards a product-driven AA model, with high-value payments integrated into the core.</dd></div>
         </dl>
-        <ul class="tags"><li>AA</li><li>LD → AA</li><li>MM → AA</li><li>TPH</li><li>RTGS</li></ul>
+        <ul class="tags"><li>AA</li><li>LD â†’ AA</li><li>MM â†’ AA</li><li>TPH</li><li>RTGS</li></ul>
       </article>
 
       <article class="case glass reveal">
@@ -202,13 +204,14 @@
             <h3 id="simTitle"><i class="fa-solid fa-satellite-dish" aria-hidden="true"></i> Transaction Flow Simulator</h3>
             <p class="muted">Pick a scenario and follow the message through the omnichannel suite.</p>
           </div>
-          <span class="pill">Simulation · sample data</span>
+          <span class="pill">Simulation Â· sample data</span>
         </div>
         <div class="sim-controls" role="group" aria-label="Scenario">
           <button type="button" data-scenario="sms" aria-pressed="true">SMS alert</button>
           <button type="button" data-scenario="ussd" aria-pressed="false">USSD balance</button>
           <button type="button" data-scenario="atm" aria-pressed="false">ATM withdrawal</button>
           <button type="button" data-scenario="reversal" aria-pressed="false">Reversal</button>
+          <button type="button" data-scenario="rest">REST + OTP</button>
           <button type="button" class="run" id="runSim"><i class="fa-solid fa-play" aria-hidden="true"></i> Run</button>
         </div>
         <ol class="flow" id="flow"></ol>
@@ -235,8 +238,46 @@
             <li><span class="step">Stage 2</span><h4>Non-XA producer</h4><p>A CALLJ Java producer on JBoss EAP 7.2 publishes to ActiveMQ on its own thread, outside T24's XA transaction.</p></li>
             <li><span class="step">Stage 3</span><h4>SMS &amp; USSD</h4><p>Spring Boot consumer sends SMS. A session-based USSD menu (<code>*384*7421#</code>) serves balances, airtime, transfers and loans.</p></li>
             <li><span class="step">Stage 4</span><h4>ATM / POS switch</h4><p>TCP ISO 8583-style switch handles 0200/0210 and 0420/0430 reversals, posting to T24 over OFS.</p></li>
+          <li>
+            <span class="step">Stage 5</span>
+            <h4>Mobile &amp; Web REST</h4>
+            <p>Open-Banking REST API (<code>/api/v1/banking</code>) with SMS OTP PIN recovery, rate limiting &amp; SHA-256 idempotency.</p>
+          </li>
           </ol>
-          <ul class="tags"><li>jBC</li><li>Java</li><li>JBoss EAP 7.2</li><li>ActiveMQ</li><li>Spring Boot</li><li>OFS</li></ul>
+          <ul class="tags"><li>jBC</li><li>Java</li><li>JBoss EAP 7.2</li><li>ActiveMQ</li><li>Spring Boot</li>
+            <li>Open-Banking REST</li>
+            <li>SHA-256 Idempotency</li><li>OFS</li></ul>
+        </article>
+                <article class="project project-wide glass reveal" data-category="payments enterprise">
+          <div class="project-head">
+            <div>
+              <h3>MasomoDesk ERP â€” Multi-Tenant School &amp; M-Pesa Treasury Engine</h3>
+              <p class="muted">Live SaaS Production System â€¢ Osongo Tech Solution</p>
+            </div>
+            <a href="https://vercel.app" target="_blank" rel="noopener noreferrer" aria-label="Open MasomoDesk ERP Live">
+              <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </div>
+          <p>
+            Full-stack multi-tenant Kenyan School ERP and banking-grade double-entry general ledger engineered to eliminate manual fee receipting. Automates Safaricom Daraja M-Pesa Express (STK Push), PayBill C2B (<code>SCHOOL#ADM</code>), and Bank IPN reconciliation with a Suspense resolution queue, KEMIS learner CSV exports, dual CBC / 8-4-4 grading, Maker-Checker approvals, and KRA-compliant statutory payroll (SHIF 2.75%, Housing Levy 1.5%, NSSF &amp; PAYE).
+          </p>
+          <div class="repo-links">
+            <a href="https://vercel.app" target="_blank" rel="noopener noreferrer">
+              <i class="fa-solid fa-globe" aria-hidden="true"></i> Live Production App (masomodesk.vercel.app)
+            </a>
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-github" aria-hidden="true"></i> Source Repository
+            </a>
+          </div>
+          <ul class="tags">
+            <li>Next.js 16</li>
+            <li>TypeScript</li>
+            <li>PostgreSQL / Prisma</li>
+            <li>M-Pesa Daraja (STK &amp; C2B)</li>
+            <li>Bank IPN</li>
+            <li>Double-Entry GL</li>
+            <li>RBAC &amp; Maker-Checker</li>
+          </ul>
         </article>
 
         <article class="project glass" data-category="cloud">
@@ -368,16 +409,16 @@
         <a class="contact glass" href="https://www.linkedin.com/in/denish-omondi-272606280" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i><span><b>LinkedIn</b>denish-omondi-272606280</span></a>
         <a class="contact glass" href="https://www.google.com/maps/search/?api=1&amp;query=Ruiru%2C+Kiambu%2C+Kenya" target="_blank" rel="noopener noreferrer"><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span><b>Location</b>Ruiru, Kiambu, Kenya</span></a>
       </div>
-      <p class="copyright">© <span id="year">2026</span> Denish Omondi Osongo</p>
+      <p class="copyright">Â© <span id="year">2026</span> Denish Omondi Osongo</p>
     </div>
   </footer>
 
   <button type="button" class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></button>
 
   <dialog class="palette" id="palette" aria-label="Command palette">
-    <input type="text" id="paletteInput" placeholder="Type a command or section…" aria-label="Search commands" autocomplete="off">
+    <input type="text" id="paletteInput" placeholder="Type a command or sectionâ€¦" aria-label="Search commands" autocomplete="off">
     <ul id="paletteList"></ul>
-    <p>↑ ↓ to move · Enter to run · Esc to close</p>
+    <p>â†‘ â†“ to move Â· Enter to run Â· Esc to close</p>
   </dialog>
   <div class="toast" id="toast" role="status"></div>
 

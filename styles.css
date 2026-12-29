@@ -82,7 +82,7 @@ code, pre { font-family: var(--mono); }
 h1 { font-size: clamp(2.3rem, 5.5vw, 4rem); line-height: 1.1; font-weight: 800; letter-spacing: -.02em; margin-bottom: 1.2rem; }
 .role-list { margin-bottom: 1.3rem; }
 .role-list li { font: 500 .86rem var(--mono); padding-left: 1.3rem; position: relative; }
-.role-list li::before { content: "›"; position: absolute; left: 0; color: var(--cyan); }
+.role-list li::before { content: "â€º"; position: absolute; left: 0; color: var(--cyan); }
 .lead { color: var(--muted); max-width: 58ch; margin-bottom: 1.8rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
 
@@ -138,7 +138,7 @@ dd { color: var(--muted); font-size: .92rem; }
 .project-head a, .project-head > i { font-size: 1.35rem; color: var(--cyan); }
 .project > p { color: var(--muted); font-size: .93rem; }
 .project .tags { margin-top: auto; }
-.pipeline { display: grid; grid-template-columns: repeat(4, 1fr); gap: .9rem; }
+.pipeline { display: grid; grid-template-columns: repeat(auto-fit, minmax(185px, 1fr)); gap: .9rem; }
 .pipeline li { background: var(--deep); border: 1px solid var(--line); border-radius: 12px; padding: 1rem; min-width: 0; }
 .pipeline h4 { font-size: .9rem; margin: .25rem 0 .4rem; }
 .pipeline p { font-size: .82rem; color: var(--muted); }
@@ -155,7 +155,7 @@ dd { color: var(--muted); font-size: .92rem; }
 .cred h3 i { color: var(--cyan); margin-right: .4rem; }
 .count { font: .74rem var(--mono); color: var(--cyan); border: 1px solid var(--line); border-radius: 99px; padding: .1rem .6rem; }
 .count::after { content: " +"; }
-.cred[open] .count::after { content: " −"; }
+.cred[open] .count::after { content: " âˆ’"; }
 .cred ul { margin-top: .6rem; }
 .cred li { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); font-size: .88rem; }
 .cred li:last-child { border-bottom: 0; }

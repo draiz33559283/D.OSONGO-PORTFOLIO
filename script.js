@@ -294,7 +294,22 @@
       ["fa-layer-group", "OFS Queue", "FUNDS.TRANSFER reverse request queued"],
       ["fa-building-columns", "T24 Core", "Original transfer reversed"],
       ["fa-receipt", "ATM", "0430 response, DE39=00 reversal accepted"]
-    ]
+    ],
+    rest: [
+      ["fa-lock", "REST Gateway", "POST /api/v1/banking/transfers/internal + X-API-Key + Bearer"],
+      ["fa-fingerprint", "Idempotency", "SHA-256 payload fingerprint verified (no duplicate debit)"],
+      ["fa-layer-group", "OFS Queue", "FUNDS.TRANSFER,SSI.SMS queued with X-Correlation-ID"],
+      ["fa-building-columns", "T24 Core", "Transfer committed. Ref FT-DEMO-004 (HTTP 200)"],
+      ["fa-comment-sms", "SMS 13394", "Real-time debit receipt & OTP security channel active"]
+    ],
+    mpesa: [
+      ["fa-mobile-screen", "Parent", "PayBill C2B payment KES 15,000 â€¢ Acc: KHS#1001"],
+      ["fa-money-bill-transfer", "Daraja C2B", "POST /api/payments/mpesa/c2b/confirm (TransID QK89X21)"],
+      ["fa-shield-halved", "Tenant Router", "Matched school code KHS and learner Adm #1001"],
+      ["fa-building-columns", "Double-Entry GL", "DR 1100-MPESA-CLEARING / CR 1300-STUDENT-AR"],
+      ["fa-receipt", "Official Receipt", "Fee balance updated & printable PDF receipt issued"]
+    ],
+
   };
 
   const flow = $("#flow");
@@ -342,7 +357,7 @@
     });
     timers.push(setTimeout(() => {
       items.forEach((item) => { item.classList.remove("active"); item.classList.add("done"); });
-      output.textContent += "✔ Flow complete (simulation)";
+      output.textContent += "âœ” Flow complete (simulation)";
       output.scrollTop = output.scrollHeight;
       runButton.disabled = false;
     }, scenarios[selected].length * delay));
@@ -409,6 +424,8 @@
     ["fa-file-lines", "Request resume and documentation", () => $("[data-request]").click()],
     ["fa-comment", "Chat on WhatsApp", visit("https://wa.me/254790080461")],
     ["fa-code-branch", "Open GitHub profile", visit("https://github.com/draiz33559283")],
+    ["fa-graduation-cap", "Launch MasomoDesk ERP (Live)", visit("https://masomodesk.vercel.app/")],
+    ["fa-code", "Open MasomoDesk GitHub repo", visit("https://github.com/draiz33559283")],
     ["fa-copy", "Copy email address", async () => {
       try {
         await navigator.clipboard.writeText("draizosongo@gmail.com");
